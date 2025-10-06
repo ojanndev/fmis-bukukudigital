@@ -1,0 +1,177 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Dashboard Styles */
+.dashboard-welcome-banner {
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  border-radius: 1rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.dashboard-step-card {
+  border: 2px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-step-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.dashboard-step-card:hover::before {
+  transform: scaleX(1);
+}
+
+.dashboard-step-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.dashboard-step-card.completed {
+  border-color: #10b981;
+  background-color: #ecfdf5;
+}
+
+.dashboard-step-card.incomplete {
+  border-color: #d1d5db;
+  background-color: #f9fafb;
+}
+
+.dashboard-stat-card {
+  background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-action-button {
+  background: linear-gradient(135deg, #e0f2fe, #e0e7ff);
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+  text-align: center;
+  padding: 1.25rem;
+  border: 1px solid #c7d2fe;
+}
+
+.dashboard-action-button:hover {
+  background: linear-gradient(135deg, #bae6fd, #c7d2fe);
+  transform: scale(1.03);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-progress-bar {
+  height: 0.75rem;
+  border-radius: 0.25rem;
+  overflow: hidden;
+}
+
+.dashboard-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  transition: width 0.5s ease;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .dashboard-step-card {
+    height: 100%;
+  }
+}
+
+/* Gradient backgrounds for different sections */
+.bg-gradient-blue {
+  background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+}
+
+.bg-gradient-green {
+  background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+}
+
+.bg-gradient-purple {
+  background: linear-gradient(135deg, #f3e8ff, #e9d5ff);
+}
+
+.bg-gradient-yellow {
+  background: linear-gradient(135deg, #fef9c3, #fef08a);
+}
+
+/* Activity card enhancements */
+.activity-card {
+  background: white;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  border: 1px solid #e5e7eb;
+}
+
+.activity-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Enhanced progress bar */
+.progress-container {
+  background: #dbeafe;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  height: 1rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  border-radius: 0.5rem;
+  transition: width 0.5s ease;
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Smooth transitions */
+.smooth-transition {
+  transition: all 0.3s ease;
+}
+
+/* Custom scrollbar for activity lists */
+.activity-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.activity-scroll::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.activity-scroll::-webkit-scrollbar-thumb {
+  background: #c7d2fe;
+  border-radius: 4px;
+}
+
+.activity-scroll::-webkit-scrollbar-thumb:hover {
+  background: #a5b4fc;
+}
